@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: silakka54}
 layers:
   Base:
-  - LALT
+  - LGUI
   - '1'
   - '2'
   - '3'
@@ -12,7 +12,7 @@ layers:
   - '8'
   - '9'
   - '0'
-  - RALT
+  - RGUI
   - TAB
   - Q
   - W
@@ -49,7 +49,7 @@ layers:
   - .
   - /
   - RSHFT
-  - LGUI
+  - LALT
   - Lower
   - SPACE
   - RET
@@ -69,8 +69,8 @@ layers:
   - F10
   - {t: ▽, type: trans}
   - Sft+TAB
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - F11
+  - F12
   - {t: ▽, type: trans}
   - '['
   - '~'
@@ -94,8 +94,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Sft+P
+  - Gui+Sft+4
   - '{'
   - {t: ▽, type: trans}
   - \
@@ -117,18 +117,18 @@ layers:
   - {t: BT, h: '2'}
   - '&studio_unlock'
   - BT CLR
+  - F13
+  - F14
+  - F15
+  - F16
+  - F17
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&bootloader'
   - HOME
   - PG DN
   - PG UP
@@ -136,11 +136,11 @@ layers:
   - DEL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: LSHFT, h: sticky}
+  - {t: LCTRL, h: sticky}
+  - {t: LGUI, h: sticky}
+  - {t: LALT, h: sticky}
   - MUTE
-  - VOL DN
-  - VOL UP
-  - PP
   - LEFT
   - DOWN
   - UP
@@ -148,12 +148,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - PREV
+  - PP
   - NEXT
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - VOL DN
+  - VOL UP
+  - '&bootloader'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
