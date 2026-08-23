@@ -151,3 +151,52 @@ exists (linkarzu's yabai layer). PARKED unless owner opts in.
 - Miryoku wholesale — second retrain; its two stealable mechanisms
   (mods-as-plain-keys-on-layers, thumb repeat tradeoff) are already
   embedded in Phases 3/4 design.
+
+## Amendment 2026-08-23 (owner-approved)
+
+- **Phase 2 verdict: failed structurally in 12 days.** Four AeroSpace
+  chords physically impossible (alt-shift-semicolon/tab/1/0) and the
+  top-left Alt reach tripped every WM chord (dotfiles
+  docs/aerospace-silakka54-audit.md). The hypothesis survived: dedication
+  was never the problem, placement of the spam modifier was.
+- **Phase 2.2 and Phase 3 ship COMBINED, one flash.** Owner call. This
+  retires the phase-versus-phase verdict: the bake-off reframes from
+  controlled comparison to adopt-and-tune. The friction log now measures
+  per-path displacement, not phase-vs-phase; the fewer-timers tie-break
+  rule loses its evidence base and is retired with it.
+- **Phase 2.2** — thumb-Alt + mirrored Cmd rails: position 0 LALT→LGUI,
+  position 11 RALT→RGUI, position 48 LGUI→plain held LALT. esc_ctl
+  require-prior-idle retuned 190→150 (10500/70wpm, owner at 60-70).
+  Additions: F11/F12 on Lower Q/W; pre-chorded LS(P) on Lower X
+  (composable palette — cmd/ctrl-shift-p are pinky-collision-impossible
+  otherwise) and LG(LS(N4)) on Lower C (one-handed screenshot); F13-F17
+  on Raise row 0 right (app-bindable spares); &bootloader on Raise T
+  (left half) and N (right half) — reset behaviors run on the half
+  hosting the key. Raise+Space LG(SPACE) kept: two thumbs beats the
+  corner-pinky-plus-thumb claw.
+- **Phase 3 as shipped, altered from the locked text:** stickies on the
+  LEFT home row of Raise only (A/S/D/F = sk Shift/Ctrl/Cmd/Alt,
+  pinky→index). One-shots queue the modifier and the target follows
+  release, so right-hand targets need no mirrored right-side stickies;
+  arrows survive on HJKL. Media relocated: Mute on G, Prev/Play/Next on
+  Z/X/C, Vol-/Vol+ on V/B. Stock &sk: no quick-release (preserves
+  chaining), 1s decay, ignore-modifiers default.
+- **Utility-key rules:** chorded keycodes on layers yes, typed-sequence
+  macros no. Bake tiers: nothing baked where hold semantics matter
+  (cmd-tab), shift-only baked for composable families (LS(TAB), LS(P)),
+  fully baked only for one-handedness (LG(LS(N4))). The cluster grows
+  only via friction-log evidence.
+- **Impossibility ledger under the new base:** cmd-shift or ctrl-shift
+  plus a pinky-column key (p z a q tab 1 0 semicolon) has no direct
+  chord — routes: sticky path, or held mod + a pre-shifted Lower key.
+  alt-space and alt+any-Lower-output cannot exist (LAlt shares the left
+  thumb with Space and Lower). Alt+Raise-outputs are fine (opposite
+  thumbs).
+- **Phase 4 gate:** WPM condition met at the top of the owner's 60-70
+  range. Second clause still governs — runs only if the shipped
+  architecture leaves friction worth the top risk tier, decided after
+  the measurement window.
+- **Measurement restart:** baseline resets on flash day. Log tags:
+  `rail` (dedicated-chord event), `sk` (sticky-path event), `to`
+  (sticky timeout). Window rules unchanged (7 days minimum, extend to
+  14 if promising-but-unstable; FATAL rule armed).
