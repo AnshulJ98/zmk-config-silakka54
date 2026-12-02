@@ -11,7 +11,7 @@ whose experiments graduate into `config/silakka54.keymap`.
 |---|---|
 | `build.yaml` | CI build matrix: left (with Studio), right, settings-reset |
 | `config/west.yml` | Pins ZMK to `v0.3.0` — the firmware version is versioned here |
-| `config/silakka54.keymap` | The keymap. Three layers + commented week-3 home-row-mod scaffold |
+| `config/silakka54.keymap` | The keymap. Three layers, a Lower+Raise conditional layer + commented week-3 home-row-mod scaffold |
 | `config/silakka54.conf` | Firmware options (deep sleep) |
 | `config/silakka54.json` | Physical layout JSON for keymap-drawer and nickcoutsos keymap-editor |
 | `config/boards/shields/silakka54/` | The shield: matrix wiring, transform, Studio physical layout |

@@ -200,3 +200,29 @@ exists (linkarzu's yabai layer). PARKED unless owner opts in.
   `rail` (dedicated-chord event), `sk` (sticky-path event), `to`
   (sticky timeout). Window rules unchanged (7 days minimum, extend to
   14 if promising-but-unstable; FATAL rule armed).
+
+## Amendment 2026-12-02 (owner-approved)
+
+- **Why:** Cmd and Ctrl both sat on the right outer column (RGUI at
+  position 11, RCtrl at 23), and `esc_ctl` gives Ctrl with right-hand
+  keys only. Owner's biggest friction: the right-pinky reach for both.
+- **Thumb Cmd:** position 51, tap Enter, hold RGUI (`ret_cmd`:
+  balanced, 280 ms, no prior-idle, no quick-tap).
+- **Bottom-row mods:** C (39) and comma (44) hold = Ctrl, dot (45)
+  hold = RAlt (`brl`/`brr`: balanced, 280/175/150, hold only with the
+  opposite hand or positions 48 49 52; Space, Enter and Backspace always
+  resolve as a tap).
+- **Both layer (layer 3, Lower + Raise held):** HJKL send cmd+opt+arrows
+  (kitty pane focus), U/I send cmd+PgDn/PgUp, F sends cmd+opt+f (kitty
+  pane maximize). Cmd and Raise share the right thumb, so these chords
+  have no direct form with a thumb Cmd.
+- **Unchanged:** corner Cmd keys, RCtrl and `esc_ctl` stay as the
+  fallback; Raise stickies and media keys stay where they are.
+- **Fallback rule:** if the Enter hold sends a stray Enter that runs a
+  shell line, Cmd moves to hold V / M and everything else stays.
+- **Queued, not in this flash, decided after about a week:** `esc_ctl`
+  to plain Esc; Raise stickies from `&sk` to `&kp`; reuse of the corner
+  Cmd keys and RCtrl.
+- **Measurement restart:** baseline resets on flash day. Log tags:
+  `ret` (Enter-hold event), `brm` (bottom-row mod event), `both`
+  (Both-layer event).

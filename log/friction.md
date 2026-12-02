@@ -25,3 +25,13 @@ Phase 2.2+3 combined (flashed 2026-08-23): thumb-Alt + Cmd rails +
 left-home stickies + utility keys. Baseline RESTARTS here; entries above
 belong to the retired Phase 1+2 baseline. Tags: rail (dedicated-chord
 event), sk (sticky-path event), to (sticky timeout).
+
+2026-08-23 15:19 aerospace.toml changed mid-baseline: pruned alt-s/alt-w/alt-slash/alt-shift-space/alt-shift-minus/alt-shift-equal + sketchybar line, alt-m gained --wrap-around, alt-semicolon = workspace-back-and-forth added; alt-tab removal pending owner verify of alt-m.
+2026-08-23 15:41 alt-m wrap-around verified by owner; alt-tab unbound in aerospace.toml (option-tab now passes through to apps).
+
+---
+
+Thumb Cmd + bottom-row mods + Both layer (flashed 2026-12-02, left half):
+Enter hold = Cmd, C/comma hold = Ctrl, dot hold = Alt, Lower+Raise =
+pane focus and cmd+PgUp/PgDn. Baseline RESTARTS here. Tags: ret
+(Enter-hold event), brm (bottom-row mod event), both (Both-layer event).
