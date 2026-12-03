@@ -167,23 +167,23 @@ layers:
   - {t: ▽, type: trans}
   Both:
   - {t: ▽, type: trans}
+  - Gui+Alt+1
+  - Gui+Alt+2
+  - Gui+Alt+3
+  - Gui+Alt+4
+  - Gui+Alt+5
+  - Gui+Alt+6
+  - Gui+Alt+7
+  - Gui+Alt+8
+  - Gui+Alt+9
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - Gui+Alt+E
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+Alt+T
   - {t: ▽, type: trans}
   - Gui+PG DN
   - Gui+PG UP
@@ -195,7 +195,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Gui+Alt+F
-  - {t: ▽, type: trans}
+  - Ctl+\
   - Gui+Alt+LEFT
   - Gui+Alt+DOWN
   - Gui+Alt+UP
@@ -207,11 +207,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - Gui+Alt+B
+  - Gui+Alt+N
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Ctl+Alt+[
+  - Ctl+Alt+]
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
