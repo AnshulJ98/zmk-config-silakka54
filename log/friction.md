@@ -33,5 +33,6 @@ event), sk (sticky-path event), to (sticky timeout).
 
 Thumb Cmd + bottom-row mods + Both layer (flashed 2026-12-02, left half):
 Enter hold = Cmd, C/comma hold = Ctrl, dot hold = Alt, Lower+Raise =
-pane focus and cmd+PgUp/PgDn. Baseline RESTARTS here. Tags: ret
+kitty layer (workspaces 1-9, pane focus, maximize, Go to, cmd+PgUp/PgDn).
+Baseline RESTARTS here. Tags: ret
 (Enter-hold event), brm (bottom-row mod event), both (Both-layer event).

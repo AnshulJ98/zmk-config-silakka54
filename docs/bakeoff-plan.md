@@ -212,10 +212,17 @@ exists (linkarzu's yabai layer). PARKED unless owner opts in.
   hold = RAlt (`brl`/`brr`: balanced, 280/175/150, hold only with the
   opposite hand or positions 48 49 52; Space, Enter and Backspace always
   resolve as a tap).
-- **Both layer (layer 3, Lower + Raise held):** HJKL send cmd+opt+arrows
-  (kitty pane focus), U/I send cmd+PgDn/PgUp, F sends cmd+opt+f (kitty
-  pane maximize). Cmd and Raise share the right thumb, so these chords
-  have no direct form with a thumb Cmd.
+- **Both layer (layer 3, Lower + Raise held), the kitty layer:** every
+  key sends a whole chord, so none depends on hold-tap timing. 1-9 send
+  cmd+alt+1..9 (switch workspace), HJKL cmd+opt+arrows (pane focus), U/I
+  cmd+PgDn/PgUp, F cmd+alt+f (pane maximize), G ctrl+backslash (Go to
+  picker), N/T/B/E cmd+alt+letter (new workspace, shell, sidebar,
+  scrollback), comma/dot ctrl+alt+[ / ] (previous/next workspace). The
+  bindings on 1-5, T and N shadow Raise's BT_SEL, BT_CLR and
+  `&bootloader`. Kitty's config is unchanged.
+- **Corner Cmd is still required:** AeroSpace cmd-enter,
+  cmd-shift-enter and cmd-alt-enter (the kmain launchers) tap Enter, so
+  Cmd cannot come from the Enter hold.
 - **Unchanged:** corner Cmd keys, RCtrl and `esc_ctl` stay as the
   fallback; Raise stickies and media keys stay where they are.
 - **Fallback rule:** if the Enter hold sends a stray Enter that runs a

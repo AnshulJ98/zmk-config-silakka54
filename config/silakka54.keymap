@@ -189,18 +189,25 @@
             >;
         };
 
-        /* Lower + Raise. Cmd, Alt and Raise cannot be held together (Cmd
-         * and Raise share the right thumb), so the chords that need all
-         * of them are sent whole: kitty pane focus (cmd+opt+arrows) on
-         * HJKL and cmd+PgDn/PgUp on U/I, matching PgDn/PgUp on Raise.
-         * F sends cmd+opt+f (kitty pane maximize) so it sits beside them. */
+        /* Lower + Raise: the kitty layer. Every key sends a whole chord,
+         * so nothing here depends on hold-tap timing.
+         *   1-9   cmd+alt+1..9   switch workspace
+         *   HJKL  cmd+opt+arrows pane focus (Cmd and Raise share the right
+         *                        thumb, so this has no direct chord)
+         *   U / I cmd+PgDn/PgUp  matching PgDn/PgUp on Raise
+         *   F     cmd+alt+f      pane maximize
+         *   G     ctrl+backslash Go to picker (also works in ssh panes)
+         *   N T B E  cmd+alt+letter  new workspace, shell, sidebar, scrollback
+         *   , / .    ctrl+alt+[ / ]  previous / next workspace
+         * The bindings on 1-5, T and N also shadow Raise's BT_SEL, BT_CLR
+         * and &bootloader, which this layer would otherwise fall through to. */
         both_layer {
             display-name = "Both";
             bindings = <
-&trans &trans &trans &trans &trans &trans    &trans           &trans           &trans         &trans            &trans &trans
-&trans &trans &trans &trans &trans &trans    &trans           &kp LG(PG_DN)    &kp LG(PG_UP)  &trans            &trans &trans
-&trans &trans &trans &trans &kp LG(LA(F)) &trans    &kp LG(LA(LEFT)) &kp LG(LA(DOWN)) &kp LG(LA(UP)) &kp LG(LA(RIGHT)) &trans &trans
-&trans &trans &trans &trans &trans &trans    &trans           &trans           &trans         &trans            &trans &trans
+&trans &kp LG(LA(N1)) &kp LG(LA(N2)) &kp LG(LA(N3)) &kp LG(LA(N4)) &kp LG(LA(N5))    &kp LG(LA(N6))   &kp LG(LA(N7))   &kp LG(LA(N8))    &kp LG(LA(N9))    &trans &trans
+&trans &trans        &trans        &kp LG(LA(E)) &trans        &kp LG(LA(T))     &trans           &kp LG(PG_DN)    &kp LG(PG_UP)     &trans            &trans &trans
+&trans &trans        &trans        &trans        &kp LG(LA(F)) &kp LC(BSLH)      &kp LG(LA(LEFT)) &kp LG(LA(DOWN)) &kp LG(LA(UP))    &kp LG(LA(RIGHT)) &trans &trans
+&trans &trans        &trans        &trans        &trans        &kp LG(LA(B))     &kp LG(LA(N))    &trans           &kp LC(LA(LBKT))  &kp LC(LA(RBKT))  &trans &trans
                      &trans &trans &trans    &trans &trans &trans
             >;
         };
