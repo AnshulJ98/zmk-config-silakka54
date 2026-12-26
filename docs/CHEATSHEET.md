@@ -8,7 +8,7 @@
   only in bootloader mode.
 - Red LED = charging. Battery % shows in the macOS Bluetooth menu when
   connected over BLE.
-- Deep sleep after ~30 min idle; first keypress wakes it with a short delay.
+- Deep sleep after ~15 min idle; first keypress wakes it with a short delay.
 - Power switches: off for transport, otherwise leave on.
 
 ## Studio vs repo (the workflow)

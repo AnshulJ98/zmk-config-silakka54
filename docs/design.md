@@ -49,7 +49,7 @@ be the same pinky). Grave lives on Lower+G; Tilde added on Lower+T.
 | `~` | Lower+T (above backtick on Lower+G) |
 | BT_CLR placement | Moved from the minus position (adjacent to live nav muscle memory — one slip while holding Raise nuked the Mac pairing) to Raise+5, inside the deliberate left-hand BT cluster |
 | Studio unlock | Raise+4 and Lower+grave-corner. The second one is all-left-hand: Studio is exactly the tool needed when the right half misbehaves, so unlock must not depend on the split link |
-| Deep sleep | `CONFIG_ZMK_SLEEP=y`: first keypress after ~30 min idle takes a beat to wake — expected, not a fault |
+| Deep sleep | `CONFIG_ZMK_SLEEP=y`: first keypress after ~15 min idle takes a beat to wake — expected, not a fault |
 | No right Shift | Left-pinky Shift for everything. Livable; HRM at week 3 adds Shift to the right home row. Parked |
 
 ## Studio "not showing properly" — likely explanations, in order

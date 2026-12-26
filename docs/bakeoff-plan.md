@@ -211,16 +211,16 @@ exists (linkarzu's yabai layer). PARKED unless owner opts in.
 - **Bottom-row mods:** C (39) and comma (44) hold = Ctrl, dot (45)
   hold = RAlt (`brl`/`brr`: balanced, 280/175/150, hold only with the
   opposite hand or positions 48 49 52; Space, Enter and Backspace always
-  resolve as a tap).
-- **Both layer (layer 3, Lower + Raise held), the kitty layer:** every
-  key sends a whole chord, so none depends on hold-tap timing. 1-9 send
+  resolve as a tap; corrected below).
+- **Both layer (layer 3, Lower + Raise held), the kitty layer (now Rex and
+  Pi Roam, see below):** every key sends a whole chord, so none depends on hold-tap timing. 1-9 send
   cmd+alt+1..9 (switch workspace), HJKL cmd+opt+arrows (pane focus), U/I
   cmd+PgDn/PgUp, F cmd+alt+f (pane maximize), G ctrl+backslash (Go to
   picker), N/T/B/E cmd+alt+letter (new workspace, shell, sidebar,
   scrollback), comma/dot ctrl+alt+[ / ] (previous/next workspace). The
   bindings on 1-5, T and N shadow Raise's BT_SEL, BT_CLR and
   `&bootloader`. Kitty's config is unchanged.
-- **Corner Cmd is still required:** AeroSpace cmd-enter,
+- **Corner Cmd is still required (reason superseded, see below):** AeroSpace cmd-enter,
   cmd-shift-enter and cmd-alt-enter (the kmain launchers) tap Enter, so
   Cmd cannot come from the Enter hold.
 - **Unchanged:** corner Cmd keys, RCtrl and `esc_ctl` stay as the
@@ -233,3 +233,16 @@ exists (linkarzu's yabai layer). PARKED unless owner opts in.
 - **Measurement restart:** baseline resets on flash day. Log tags:
   `ret` (Enter-hold event), `brm` (bottom-row mod event), `both`
   (Both-layer event).
+
+### Corrections 2026-12-26
+
+- **Bottom-row mods:** Space, Enter and Backspace are not hold triggers.
+  If the 150 or 175 ms rule has not forced a tap, the 280 ms timer or
+  release of another key pressed while the bottom-row key was undecided
+  selects hold, unless the first recorded release was outside the trigger
+  list. A key that was already down can supply that first release without
+  deciding the hold-tap. A release after the hold is decided cannot undo it.
+- **Kitty layer:** Rex and Pi Roam use the Both layer now, not kitty.
+- **Corner Cmd:** the AeroSpace launchers are gone since 2026-12-13. The
+  reason to keep one now is Rex's default cmd-enter, cmd-shift-enter and
+  cmd-alt-enter, which tap Enter too.

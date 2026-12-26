@@ -87,12 +87,22 @@
             hold-trigger-on-release;
         };
 
-        /* Bottom-row mods: C and comma hold = Ctrl, dot hold = Alt. The
-         * hold only triggers with the opposite hand, the Alt thumb, Lower
-         * or Raise. Space, Enter and Backspace (50 51 53) are left out on
-         * purpose: an overlapped ", " or ". " or ".<Enter>" must come out
-         * as typed, never as ctrl-space, alt-space (a non-breaking space
-         * on macOS) or alt-enter. */
+        /* Bottom-row mods: C and comma hold = Ctrl, dot hold = Alt.
+         * A press less than 150 ms after a non-modifier keypress is a tap.
+         * So is re-pressing the last tapped position less than 175 ms
+         * after its previous press.
+         *
+         * Otherwise, releasing the bottom-row key before the 280 ms
+         * deadline taps. The timer, or releasing another key pressed
+         * while this one was undecided, selects hold unless the first
+         * release ZMK recorded was outside the trigger list. Releasing
+         * a key that was already down can set that position without
+         * deciding the hold-tap.
+         *
+         * Space, Enter and Backspace (50 51 53) are outside the trigger
+         * list, so that a quick ", " or ". " comes out as typed. If one is
+         * the first recorded release, it can veto the hold; it cannot
+         * undo a hold that has already been decided. */
         brl: bottom_row_mod_left {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -189,16 +199,18 @@
             >;
         };
 
-        /* Lower + Raise: the kitty layer. Every key sends a whole chord,
-         * so nothing here depends on hold-tap timing.
-         *   1-9   cmd+alt+1..9   switch workspace
-         *   HJKL  cmd+opt+arrows pane focus (Cmd and Raise share the right
-         *                        thumb, so this has no direct chord)
+        /* Lower + Raise: whole chords for Rex and Pi Roam, first made for
+         * kitty. Nothing here depends on hold-tap timing.
+         *   1-9   cmd+alt+1..9   switch session
+         *   HJKL  cmd+opt+arrows pane focus (thumb Cmd and Raise share the
+         *                        right thumb)
          *   U / I cmd+PgDn/PgUp  matching PgDn/PgUp on Raise
          *   F     cmd+alt+f      pane maximize
-         *   G     ctrl+backslash Go to picker (also works in ssh panes)
-         *   N T B E  cmd+alt+letter  new workspace, shell, sidebar, scrollback
-         *   , / .    ctrl+alt+[ / ]  previous / next workspace
+         *   G     ctrl+backslash switch session in Pi Roam; in a terminal the
+         *                        program gets it
+         *   N T B E  cmd+alt+letter  new session, Rex Quick Terminal, sidebar,
+         *                           copy or read mode
+         *   , / .    ctrl+alt+[ / ]  previous / next session
          * The bindings on 1-5, T and N also shadow Raise's BT_SEL, BT_CLR
          * and &bootloader, which this layer would otherwise fall through to. */
         both_layer {
