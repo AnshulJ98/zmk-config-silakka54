@@ -1,0 +1,23 @@
+#!/bin/sh
+# Add one dated line to log/friction.md in this repo, from any folder.
+#   kblog ret Enter ran the line, wanted Cmd+K
+#   kblog            asks for the line, so quotes, ? and * are safe
+# Tags: ret (Enter hold), brm (C, comma or dot hold), both (Both layer).
+script=$(readlink -f "$0") || {
+	printf 'kblog: cannot resolve %s\n' "$0" >&2
+	exit 1
+}
+log=$(dirname "$script")/../log/friction.md
+line=$*
+if [ -z "$line" ]; then
+	printf 'log: ' >&2
+	IFS= read -r line
+fi
+[ -n "$line" ] || { echo 'kblog: nothing to log' >&2; exit 1; }
+[ -f "$log" ] || { echo "kblog: no log at $log" >&2; exit 1; }
+case "$line" in
+	*'
+'*) printf 'kblog: expected a single line\n' >&2; exit 1 ;;
+esac
+stamp=$(date '+%F %H:%M') || exit 1
+printf '%s %s\n' "$stamp" "$line" >>"$log" && printf '%s %s\n' "$stamp" "$line"
